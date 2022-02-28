@@ -7,4 +7,5 @@
 |3|Ashrith|Hubli|Gaming|
 |4|Pradeep|Hubli|Cricket|
 
-![](https://thumbs.dreamstime.com/z/teamwork-team-together-collaboration-business-communication-outd-outdoors-concept-48568990.jpg)
+![](https://thumbs.dreamstime.com/z/teamwork-team-together-collaboration-business-communication-outd-outdoors-concept-48568990.jpg
+
